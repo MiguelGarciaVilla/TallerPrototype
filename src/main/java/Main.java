@@ -13,7 +13,6 @@ public class Main {
         listaEtiquetas.add("#Tareas");
         listaEtiquetas.add("#Estudiar");
         listaEtiquetas.add("#Trabajar");
-
         PlantillaEmail plantillaEmail= new PlantillaEmail(
                 "email@gmail.com",
                 "Vida diaria",
