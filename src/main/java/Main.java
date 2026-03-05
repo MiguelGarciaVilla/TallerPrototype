@@ -3,7 +3,6 @@ import java.util.ArrayList;
 public class Main {
     public static void main(String[] args) {
         RegistroPlantillas reg = new RegistroPlantillas();
-
         ArrayList<String> listaDestinatarios= new ArrayList<>();
         listaDestinatarios.add("Luis");
         listaDestinatarios.add("Miguel");
